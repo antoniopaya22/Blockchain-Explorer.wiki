@@ -1,4 +1,4 @@
-# Desplegar API
+# Desplegar
 
 Una vez realizados correctamente los pasos indicados en los prerrequisitos se deberá ejecutar el siguiente comando para levantar el Blockchain-Explorer:
 
